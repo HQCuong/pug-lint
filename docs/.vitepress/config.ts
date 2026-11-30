@@ -103,6 +103,7 @@ function sidebar(l: Locale): DefaultTheme.SidebarItem[] {
         { text: s.configuration, link: `${p}guide/configuration` },
         { text: s.editorSetup, link: `${p}guide/editor-setup` },
         { text: s.oxlint, link: `${p}guide/oxlint` },
+        { text: s.shopifyPolaris, link: `${p}guide/shopify-polaris` },
       ],
     },
     {

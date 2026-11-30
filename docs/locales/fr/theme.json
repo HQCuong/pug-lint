@@ -16,6 +16,7 @@
     "configuration": "Configuration",
     "editorSetup": "Configuration de l'éditeur",
     "oxlint": "Utilisation avec oxlint",
+    "shopifyPolaris": "Utilisation avec Shopify Polaris",
     "howItWorks": "Fonctionnement",
     "overview": "Vue d'ensemble",
     "fixGuard": "Le fix guard",
