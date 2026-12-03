@@ -9,9 +9,12 @@ import type { EslintVersion } from '../helpers/eslint-versions.ts'
 
 const vueRecommended = pluginVue.configs['flat/recommended'] as Linter.Config[]
 
-function calculate(v: EslintVersion, config: Linter.Config[], file: string): Promise<Linter.Config> {
+async function calculate(v: EslintVersion, config: Linter.Config[], file: string): Promise<Linter.Config> {
   const eslint = new v.ESLint({ overrideConfigFile: true, overrideConfig: config })
-  return eslint.calculateConfigForFile(file) as Promise<Linter.Config>
+  // ESLint >= 10.16 types this as `CalculatedConfig | undefined`; older versions as `any`.
+  const resolved: unknown = await eslint.calculateConfigForFile(file)
+  if (resolved === undefined) throw new Error(`ESLint resolved no config for ${file}`)
+  return resolved as Linter.Config
 }
 
 /** `languageOptions.parserOptions` of a resolved config, untyped. */
