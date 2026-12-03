@@ -8,7 +8,7 @@ export interface RuleVerdict {
 }
 
 /** The eslint-plugin-vue version this table was generated against. */
-export const generatedAgainst: string = '10.12.1'
+export const generatedAgainst: string = '10.13.0'
 
 /** One verdict per non-deprecated eslint-plugin-vue rule. */
 export const vueCompat: RuleVerdict[] = [
@@ -89,6 +89,7 @@ export const vueCompat: RuleVerdict[] = [
   { rule: 'vue/no-deprecated-filter', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
   { rule: 'vue/no-deprecated-functional-template', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
   { rule: 'vue/no-deprecated-html-element-is', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
+  { rule: 'vue/no-deprecated-html-elements', status: 'untested', reason: 'no report on any fixture or option set' },
   { rule: 'vue/no-deprecated-inline-template', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
   { rule: 'vue/no-deprecated-model-definition', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
   { rule: 'vue/no-deprecated-props-default-this', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
