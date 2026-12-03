@@ -19,14 +19,14 @@
     "docs:preview": "pnpm -C docs preview"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@types/node": "^24.0.0",
+    "@changesets/cli": "3.1.0",
+    "@types/node": "^24.19.4",
     "eslint": "^10.15.0",
     "simple-git-hooks": "2.14.0",
     "tsdown": "~0.23.7",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.74.0",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "simple-git-hooks": {
     "pre-push": "if command -v pnpm >/dev/null 2>&1; then pnpm check; else corepack pnpm check; fi"
