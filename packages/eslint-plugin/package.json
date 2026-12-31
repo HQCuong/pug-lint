@@ -55,7 +55,7 @@
   },
   "devDependencies": {
     "eslint": "^10.17.0",
-    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vue": "^10.14.0",
     "eslint9": "npm:eslint@^9.15.0",
     "pug": "^3.0.4",
     "vue-eslint-parser": "^10.5.1"
