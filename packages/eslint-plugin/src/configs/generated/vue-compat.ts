@@ -8,7 +8,7 @@ export interface RuleVerdict {
 }
 
 /** The eslint-plugin-vue version this table was generated against. */
-export const generatedAgainst: string = '10.13.0'
+export const generatedAgainst: string = '10.14.0'
 
 /** One verdict per non-deprecated eslint-plugin-vue rule. */
 export const vueCompat: RuleVerdict[] = [
@@ -102,6 +102,7 @@ export const vueCompat: RuleVerdict[] = [
   { rule: 'vue/no-deprecated-v-on-native-modifier', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
   { rule: 'vue/no-deprecated-v-on-number-modifiers', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
   { rule: 'vue/no-deprecated-vue-config-keycodes', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
+  { rule: 'vue/no-dollar-el', status: 'untested', reason: 'no report on any fixture or option set' },
   { rule: 'vue/no-dupe-keys', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
   { rule: 'vue/no-dupe-v-else-if', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
   { rule: 'vue/no-duplicate-attr-inheritance', status: 'ok', reason: 'same reports as the HTML twin; fixes clean' },
