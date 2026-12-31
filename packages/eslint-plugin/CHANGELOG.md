@@ -1,5 +1,11 @@
 # eslint-plugin-pug-vue
 
+## 0.2.2
+
+### Patch Changes
+
+- e86b599: Regenerate the eslint-plugin-vue compatibility table against eslint-plugin-vue 10.14.0, which adds `vue/no-dollar-el` (untested on Pug templates).
+
 ## 0.2.1
 
 ### Patch Changes
